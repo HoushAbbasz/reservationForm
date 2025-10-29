@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reservation Form</title>
+    <link rel='stylesheet' href="form_workshop.css">
+</head>
+<body>
+    <header>
+        <!-- Alt gives it an Alternative name incase src name is spelled incorrectly -->
+        <img src="elAmigoLogo.png" alt="El Amigo Logo">
+    </header>
+
+    <!-- div>h1+p-->
+    <!-- Look up HTML VSCode shortcuts -->
+    <div class="introduction">
+        <h1>The Best Craft Pizza in 
+            <br>         Charlotte</h1>
+        <p>
+            Bienvenidos, amigos! We are a fun casual fictional restaurant.
+        </p>
+    </div>
+
+    <div >
+        <form class="form__input--reservation-details" action="">
+            <label for="name" > YOUR NAME</label>
+            <input type="text" id="name" placeholder="Jane Miller" name="name">
+            <label for="email"> YOUR EMAIL </label>
+            <input type="text" id="email" placeholder="your@email.com" name="email">
+            <label for="res-time">RESERVATION TIME</label>
+            <input type="text" id="res-time" name="res-time" placeholder="Tomorrow at 7pm">
+            <input type="submit" value="reserve" class="form__input--reserve">
+        </form>  
+    </div>
+
+    <footer>
+        <p>
+            © 2020 El Amigo
+        </p>
+    </footer>
+</body>
+</html>

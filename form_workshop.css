@@ -1,0 +1,83 @@
+body{
+    /* Background image with URL */
+    background: black url(background.jpg) no-repeat;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    font-size: 20;
+}
+
+div{
+    background: black url(transparent_white.png);
+    opacity: 80%;
+    /* padding: 10px; */
+    margin: 10px;
+    border: 5px white solid;
+}
+
+form{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    padding:10px;
+}
+
+label{
+    width: 200px;
+    font-size: 10px;
+    padding: auto;
+    background-color: rgb(45, 45, 45);
+    color: white;
+    height: 10px;
+    border: rgb(45, 45, 45) 5px solid;
+    margin-top: 10px;
+
+}
+
+input{
+    width: 205px;
+    padding: auto;
+    background-color: white;
+    border: none;
+    height: 20px;
+    font-style: italic;
+}
+
+h1{
+    font-weight: normal;
+    margin-bottom: 10px;
+    margin-top: 0px;
+    font-size: 45px;
+    display: flex;
+    justify-content: center;
+}
+
+.introduction{
+    border: solid 10px black;
+    padding: 30px;
+    font-weight: 400;
+}
+
+.form__input--reservation-details{
+width: 450px;
+border: white solid 5px;
+}
+
+
+
+p{
+    color: gray;
+    font-weight: lighter;
+}
+
+.form__input--reserve{
+    background: rgb(151, 15, 15);
+    width: 210px;
+    color: white;
+    margin-top: 10px;
+    font-style: italic;
+}
+
